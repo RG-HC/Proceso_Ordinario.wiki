@@ -1,0 +1,1 @@
+### En parte fue entretenido hacer un analizador, lo que si fue muy complejo tanto que lo repetí muchas veces, hay veces que no podía realizarlo ya que mi netbeans en algunas ocasiones no funcionaba correctamente , ya acabando el compilador se sintió bien terminarlo y la experiencia que he adquirido espero usarla en un futuro o hacerlo a la primera sin errores.
