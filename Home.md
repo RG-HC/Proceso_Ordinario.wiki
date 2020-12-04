@@ -1,2 +1,2 @@
 
-###  analizador léxico y sintáctico usando  la herramienta jflex y jcup e integrando las librerías rsyntaxTextArea
+###  Analizador léxico y sintáctico usando  la herramienta jflex y jcup e integrando las librerías rsyntaxTextArea
